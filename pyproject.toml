@@ -30,7 +30,7 @@ dependencies = [
 dev = [
     "asyncpg==0.32.0",
     "databases==0.9.0",
-    "httpx2==2.16.2",
+    "httpx2==2.18.0",
     "matplotlib==3.11.2",
     "mkdocs-click==0.9.0",
     "mkdocs-material==9.8.2",
@@ -38,8 +38,8 @@ dev = [
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "ruff==0.17.6",
-    "ty==0.0.114",
-    "types-pyyaml==6.0.12.20261122",
+    "ty==1.2.0",
+    "types-pyyaml==6.0.12.20261206",
 ]
 
 [project.urls]
