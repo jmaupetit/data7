@@ -30,16 +30,16 @@ dependencies = [
 dev = [
     "asyncpg==0.32.0",
     "databases==0.9.0",
-    "httpx2==2.18.0",
+    "httpx2==2.18.1",
     "matplotlib==3.11.2",
     "mkdocs-click==0.9.0",
-    "mkdocs-material==9.8.2",
-    "psycopg[binary,pool]==3.3.9",
+    "mkdocs-material==9.8.3",
+    "psycopg[binary,pool]==3.3.10",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "ruff==0.17.6",
-    "ty==1.2.0",
-    "types-pyyaml==6.0.12.20261206",
+    "ruff==0.17.8",
+    "ty==1.5.0",
+    "types-pyyaml==6.0.12.20261217",
 ]
 
 [project.urls]
